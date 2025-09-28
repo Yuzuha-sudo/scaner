@@ -1,0 +1,5 @@
+--- Nmap Scan Report for 127.0.0.1 ---
+
+Port: 631/tcp            State: open     Service: ipp
+  Version: CUPS 2.4
+------------------------------
